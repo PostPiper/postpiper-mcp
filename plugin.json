@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "postpiper",
+  "version": "1.0.0",
+  "description": "Draft, review, schedule, and publish social posts with PostPiper. Manage connected accounts, post history, and images through a hosted MCP server.",
+  "homepage": "https://www.postpiper.ai/",
+  "repository": "https://github.com/PostPiper/postpiper-mcp",
+  "keywords": ["social-media", "publishing", "scheduling", "drafts", "mcp"]
+}
